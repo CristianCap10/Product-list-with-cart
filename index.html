@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="main">
+    <div class="content_box">
+      <div class="content_box_product" id="contenedor_productos">
+        <!-- <div class="box_product">
+          <div class="box_imagen_product">
+            <img src="assets/images/image-baklava-desktop.jpg" class="imagen">
+            <div class="box_actions">
+              <button type="button" class="action_cart">
+                <span><img src="assets/images/icon-add-to-cart.svg"></span>
+                <span>Add to Cart</span>
+              </button>
+
+               <div class="action_cart cart">
+                <button type="button" class="action">-</button>
+                <span>0</span>
+                <button type="button" class="action">+</button>
+               </div>                
+            </div>
+          </div>
+
+          <div class="box_detalles">
+            <h2 class="title_detalles">Waffle</h2>
+            <h2 class="producto">Waffle</h2>
+            <h2 class="precio">6.50</h2>
+          </div>
+        </div> -->
+      </div><!--content_box_product-->
+      
+    <div class="content_carrito">
+        <div class="box_carrito">
+        <div class="container">
+          <span class="title_cart">Your Cart</span><span class="title_cart numero_total">(0)</span> 
+
+          <div class="carrito_vacio">
+              <div class="box_imagen_carrito">
+                <img src="illustration-empty-cart.svg" class="imagen_carrito">
+                <span class="title_carrito">  Your added items will appear here</span>
+              </div>
+          </div><!--carrito_vacio-->
+          
+          <div class="contenedor" id="contenedor_carrito">
+            <!-- <div class="grupo_producto">
+              <div class="box_grupo">
+                <span class="title_prod_cart">Classic</span>
+                <div class="box_precio">
+                  <span class="cantidad">1x</span><span class="precio_cart">$50</span><span class="precio_cart prec">100</span>
+                </div>
+              </div>
+
+              <button type="button" class="close"><img src="assets/images/icon-remove-item.svg"></button>
+            </div> -->
+          </div>
+
+           <div class="box_content_condirm">
+              <div class="box_total">
+                <span>Order Total</span>
+                <span class="total total_compra">46</span>
+              </div>
+
+              <button type="button" class="action_confirm" data-action="confirmar">Confirm Order</button>
+            </div><!--box_content_condirm-->
+        </div><!--container-->
+      </div><!--box_carrito-->
+    </div><!--content_carrito-->
+    </div><!--content_box-->
+
+  <div class="ligthbox">
+    <div class="card">
+    <div class="check">✔️</div>
+    <h2>Order Confirmed</h2>
+    <p class="subtitle">We hope you enjoy your food!</p>
+
+    <div class="order-items" id="contenedor_confirmar">
+      <!-- <div class="item">
+        <img src="https://picsum.photos/50/50?random=1" alt="Classic Tiramisu">
+        <div class="item-info">
+          <p>Classic Tiramisu</p>
+          <span>1x @ $5.50</span>
+        </div>
+        <div class="price">$5.50</div>
+      </div> -->
+
+    </div>
+
+    <div class="total">
+      <span>Order Total</span>
+      <span class="total_compra_confirmar">$46.50</span>
+    </div>
+
+    <button type="button" class="btn" data-action="nuevaOrden">Start New Order</a>
+  </div>
+  </div><!--ligthbox-->
+  </main>
+</body>
+<script defer src="index.js"></script>
+</html>
